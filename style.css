@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+}
+form input {
+    padding: 10px;
+    margin: 5px;
+}
+form button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+.chain {
+    margin-top: 20px;
+}
+.block {
+    background-color: #fff;
+    border: 2px solid #333;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    text-align: left;
+}
+.valid { color: green; font-weight: bold; }
+.invalid { color: red; font-weight: bold; }
